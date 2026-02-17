@@ -1,2 +1,2 @@
-# html-starter
-стартовый шаблон для верстки
+# VK-like-main-page
+
